@@ -1,0 +1,18 @@
+# 1. Кэш Python 
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# 2. Виртуальные окружения 
+.venv/
+venv/
+env/
+
+# 3. Папки IDE 
+.vscode/
+.idea/
+*.swp
+
+# 4. Результаты и логи 
+data/output.*
+data/app.log
