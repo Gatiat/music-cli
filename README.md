@@ -121,6 +121,4 @@ python -m unittest discover tests -v
 - **Автор: Гатиатуллин Эльдар**
 - **Группа: ИТ 4-2026**
 - **Лицензия: [MIT License](LICENSE)**
-
-## Ссылка на репозиторий
-[Music CLI](https://github.com/Gatiat/music-cli)
+- **Ссылка на репозиторий: [Music CLI](https://github.com/Gatiat/music-cli)**
