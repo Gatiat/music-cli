@@ -1,0 +1,5 @@
+[
+  {"title": "Song 1", "genre": "rock", "duration": 200, "bpm": 120},
+  {"title": "Song 2", "genre": "pop", "duration": 150, "bpm": 90},
+  {"title": "Song 3", "genre": "rock", "duration": 300, "bpm": 130}
+]
