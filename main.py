@@ -187,6 +187,12 @@ def save_data(result, filename):
 def main() -> int:
     """Точка входа в программу."""
     args = parse_args()
+    
+    if args.verbose:
+        print(f"=== Music CLI v{__version__} ===")
+        print(f"Входной файл: {args.input}")
+        print(f"Выходной файл: {args.output}")
+        print(f"Режим работы: {args.mode}")
 
     #Логируем информацию о запуске и аргументах
     write_log("INFO", f"Запуск Music CLI v{__version__}")
@@ -231,11 +237,13 @@ def main() -> int:
             
     elif args.mode == "analyze":
         mode_analyze(data, args)
+        #Логируем информацию
+        write_log("INFO", "Анализ завершен")
         
     #Логируем информацию
     write_log("INFO", "Работа успешно завершена")
     return 0
 
 
-if __name__  ==  "__main__":
+if __name__ == "__main__":
     sys.exit(main())
