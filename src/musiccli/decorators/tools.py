@@ -9,9 +9,7 @@ def log_calls(func):
     @functools.wraps(func)
     def wrapper(*args, **kwargs):
         """Выводит аргументы, вызывает func, выводит результат."""   
-        print(f"[LOG] Вызов '{func.__name__}' с аргументами {args}")
         result = func(*args, **kwargs)
-        print(f"[LOG] Результат: {result}")
         return result
     return wrapper
     

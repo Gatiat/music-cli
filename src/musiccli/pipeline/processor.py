@@ -18,7 +18,6 @@ class MusicPipeline:
         current = tracks
         for f in self._filters:
             current = f(current)
-            print(f'Был применен фильтр: {f.__name__}, итог: {current}')
         return current
     
     def __len__(self) -> int:
