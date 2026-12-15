@@ -1,3 +1,7 @@
+import logging
+
+logger = logging.getLogger("musiccli")
+
 class MusicPipeline:
     """Конвейер обработки плейлиста: применяет фильтры слева направо."""
     
@@ -18,6 +22,7 @@ class MusicPipeline:
         current = tracks
         for f in self._filters:
             current = f(current)
+            logger.debug(f"Применён фильтр {f.__name__}, осталось треков: {len(current)}")
         return current
     
     def __len__(self) -> int:

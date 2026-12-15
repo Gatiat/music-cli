@@ -1,7 +1,10 @@
 import functools
+import logging
+
+logger = logging.getLogger("musiccli")
 
 def log_calls(func):
-    """Логирует вызов функции и её результат в stdout.
+    """Логирует вызов функции и её результат через logger.
 
     Args:
         func: декорируемая функция.
@@ -9,7 +12,9 @@ def log_calls(func):
     @functools.wraps(func)
     def wrapper(*args, **kwargs):
         """Выводит аргументы, вызывает func, выводит результат."""   
+        logger.debug(f"Вызов '{func.__name__}' с аргументами {args}")
         result = func(*args, **kwargs)
+        logger.debug(f"Результат: {result}")
         return result
     return wrapper
     
